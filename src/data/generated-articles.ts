@@ -4632,8 +4632,8 @@ Wage inflation in garment manufacturing is not a shock, it is a structural certa
     author: { name: "TEXVENTURE Sourcing Team", role: "Manufacturing & Sourcing" },
     publishedAt: "2026-11-27",
     readTimeMinutes: 10,
-    featuredImage: "/images/cat-tshirts.webp",
-    imageAlt: "Garment minimum wage comparison 2026 Bangladesh Vietnam Cambodia basic t-shirt FOB cost",
+    featuredImage: "/images/articles/garment-wage-increase-2026-t-shirt-fob-price-impact.webp",
+    imageAlt: "Garment factory worker sewing a t-shirt, illustrating how rising 2026 minimum wages increase labor costs and t-shirt FOB prices",
     metaDescription: "How 2026 minimum wage hikes in Bangladesh, Vietnam, Cambodia and China affect basic t-shirt FOB prices, with cost breakdowns, country rankings and sourcing strategy for buyers.",
   },
 ];
