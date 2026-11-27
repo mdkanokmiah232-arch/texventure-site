@@ -119,6 +119,7 @@ function validate(a, topic, state) {
     '/products/mens-wear', '/products/kids-wear',
     '/blog/what-is-moq', '/blog/how-to-find-a-clothing-manufacturer',
     '/blog/cost-to-manufacture-a-hoodie', '/blog/bangladesh-vs-china-vs-vietnam',
+    '/blog/garment-wage-increase-2026-t-shirt-fob-price-impact',
   ]);
   const publishedBlogs = state.published.map((p) => `/blog/${p.slug}`);
   publishedBlogs.forEach((u) => existing.add(u));

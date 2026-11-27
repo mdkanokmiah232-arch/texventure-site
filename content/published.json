@@ -329,8 +329,19 @@
       "at": "2026-11-03T16:44:54.369Z",
       "commit": "821a416",
       "deploy": "live"
+    },
+    {
+      "order": 31,
+      "slug": "garment-wage-increase-2026-t-shirt-fob-price-impact",
+      "title": "Garment Wage Increases 2026: How Rising Labor Costs Are Reshaping T-Shirt FOB Prices",
+      "url": "https://texventure.com/blog/garment-wage-increase-2026-t-shirt-fob-price-impact",
+      "publishedAt": "2026-11-27",
+      "words": 1861,
+      "at": "2026-11-27T13:10:37.994Z",
+      "commit": null,
+      "deploy": "pending"
     }
   ],
   "failed": [],
-  "updatedAt": "2026-11-03T16:44:54.370Z"
+  "updatedAt": "2026-11-27T13:10:37.995Z"
 }
