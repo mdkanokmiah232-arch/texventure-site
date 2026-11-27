@@ -338,8 +338,8 @@
       "publishedAt": "2026-11-27",
       "words": 1861,
       "at": "2026-11-27T13:10:37.994Z",
-      "commit": null,
-      "deploy": "pending"
+      "commit": "ec3cd8a",
+      "deploy": "live"
     }
   ],
   "failed": [],
