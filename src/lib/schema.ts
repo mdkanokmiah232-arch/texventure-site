@@ -32,7 +32,7 @@ export function OrganizationSchema(
   const defaults: OrganizationOptions = {
     name: "TEXVENTURE",
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.png`,
+    logo: `${SITE_URL}/images/logo.png`,
     email: "zakir@texventure.com",
     telephone: "+880 135 4316246",
     address: {
@@ -45,9 +45,10 @@ export function OrganizationSchema(
     sameAs: [
       "https://www.facebook.com/texventurebd",
       "https://www.linkedin.com/company/texventure",
+      "https://wa.me/8801354316246",
     ],
     description:
-      "TEXVENTURE — Bangladesh-based apparel sourcing, buying house and garment manufacturing partner serving global brands since inception.",
+      "TEXVENTURE is a Bangladesh-based clothing manufacturer and apparel sourcing partner, founded in 2016 in Dhaka, connecting global brands with 20+ vetted garment factories and offering low MOQ production from 100 pieces per style.",
   };
 
   const config = { ...defaults, ...overrides };

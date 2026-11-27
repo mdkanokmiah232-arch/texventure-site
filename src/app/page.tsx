@@ -49,30 +49,8 @@ export const metadata: Metadata = {
 };
 
 /* ─── JSON-LD Structured Data ─── */
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "TEXVENTURE",
-  url: "https://texventure.com",
-  logo: "https://texventure.com/images/logo.png",
-  description:
-    "TEXVENTURE is a Bangladesh-based clothing manufacturer and supplier connecting global brands with 20+ certified garment factories, offering low MOQ production from 100 pieces.",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "House: 2, Road: 3/A, Sector: 5",
-    addressLocality: "Uttara, Dhaka",
-    addressCountry: "BD",
-    postalCode: "1230",
-  },
-  telephone: "+880 135 4316246",
-  email: "zakir@texventure.com",
-  sameAs: [
-    "https://www.facebook.com/texventurebd",
-    "https://www.linkedin.com/company/texventure",
-    "https://wa.me/8801354316246",
-  ],
-};
-
+// Note: Organization schema is already emitted site-wide in layout.tsx.
+// Only page-specific LocalBusiness + FAQ schema are added here to avoid duplicates.
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -209,10 +187,6 @@ export default function HomePage() {
   return (
     <>
       {/* JSON-LD Structured Data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
